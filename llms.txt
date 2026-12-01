@@ -1,0 +1,68 @@
+# Hygge IPTV
+
+> Hygge IPTV is an IPTV player app for iPhone and iPad (iOS and iPadOS 17 or later) by Aksjefokus AS, Oslo, Norway. It plays the user's own M3U/M3U8 playlists and Xtream Codes API logins, casts to Chromecast, Google TV, Android TV and Nvidia Shield, supports AirPlay to Apple TV, and shows an XMLTV TV guide (EPG). It contains no channels, films or series. Free for 3 days, then Hygge Premium ($3.99 a month, $14.99 a year or $39.99 lifetime in the US). No ads, no account.
+
+App Store: https://apps.apple.com/app/id6838486390
+Website: https://hyggeiptv.app/
+Support: support@hyggeiptv.app
+
+## What makes it different
+
+- Chromecast that works with IPTV: where a Chromecast can fetch a stream itself it plays on its own and keeps playing with the app closed; where the provider's server does not allow the TV to fetch it (CORS, the usual cause of the black screen with IPTV on Chromecast), the TV fetches it through the phone instead, so it still gets a picture.
+- Adding a playlist without typing: the app reads the server, username and password or the M3U link from a screenshot, a photo of another screen, or a QR code.
+- Large playlists stay tidy: channels are grouped by country and theme, with search in every folder.
+- Private: no account, no ads, no tracking by the developer; playlists and logins stay on the device (logins in the keychain).
+- Two playback engines: Apple's player first, and a second engine for files and streams Apple's player cannot read.
+
+## Features
+
+- Plays M3U and M3U8 playlists, from a link or a file
+- Xtream Codes API logins (server, username and password)
+- Import a playlist from a screenshot or by scanning a QR code with the camera
+- Chromecast, Google TV, Android TV and Nvidia Shield; when the provider does not let the TV fetch a stream, it goes through the phone
+- AirPlay to Apple TV and AirPlay TVs
+- TV guide (EPG) from XMLTV, with what is on now and next
+- Live TV, films and series, with resume where you stopped
+- Channels grouped by country and theme, with search in every folder
+- Favourites, recently watched and several playlists
+- Picture in picture
+- No account, no ads; playlists and logins stay on the device
+
+## Questions and answers
+
+- **Does Hygge IPTV include channels?** No. Hygge IPTV is only a player. It comes with no channels, films or series, and none are sold through it. You add the playlist or login you get from a provider you have an agreement with.
+- **Which playlists and logins does it work with?** M3U and M3U8 playlists, as a link or as a file, and Xtream Codes API logins (server address, username and password). You can type the details, paste them, read them from a screenshot or scan a QR code with the camera.
+- **Does it work with Chromecast?** Yes. Pick your TV and tap a channel. Where the Chromecast can fetch the stream itself, it keeps playing while you leave the app. Where the provider's server does not allow that, which is the usual cause of the black screen IPTV users see on Chromecast, Hygge IPTV lets the TV fetch the stream through your phone, so it still gets a picture. Chromecast with Google TV, Android TV and Nvidia Shield work too.
+- **Can I watch on Apple TV?** Yes, with AirPlay from your iPhone or iPad. Hygge IPTV runs on iPhone and iPad; there is no separate Apple TV app yet.
+- **Does it have a TV guide (EPG)?** Yes. When your playlist or provider has an XMLTV guide, the app downloads it and shows what is on now and next on every row, with the full schedule in the player. Xtream Codes logins get the provider's guide automatically.
+- **What does it cost?** Everything is free for 3 days. After that, Hygge Premium costs $3.99 a month, $14.99 a year or $39.99 once for life in the United States. Other countries see the price in their own currency in the App Store. There are no ads.
+- **Do I need an account?** No. There is no sign-up. Your playlists, logins, favourites and history stay on your device, and logins are kept in the device keychain.
+- **Which devices does it run on?** iPhone and iPad with iOS or iPadOS 17 or later. There is no Android version.
+
+## Help pages
+
+- [How to add an M3U playlist on iPhone and iPad](https://hyggeiptv.app/help/add-m3u-playlist-iphone.html): Paste the link, open a file, or read it from a screenshot or QR code.
+- [How to use an Xtream Codes API login on iPhone and iPad](https://hyggeiptv.app/help/xtream-codes-login-iphone.html): Server, username and password from your provider: live TV, films, series and the guide.
+- [How to cast IPTV from iPhone to Chromecast, and why you get a black screen](https://hyggeiptv.app/help/iptv-chromecast-iphone.html): Why the black screen happens, and how to cast live TV that keeps playing.
+- [How to watch IPTV on Apple TV with AirPlay from iPhone or iPad](https://hyggeiptv.app/help/iptv-apple-tv-airplay.html): Send live TV from the phone to an Apple TV or an AirPlay TV.
+- [TV guide (EPG) not showing, or showing the wrong times](https://hyggeiptv.app/help/epg-tv-guide-not-showing.html): Why the guide is missing for some channels, or the times are off.
+- [M3U vs M3U8: what is the difference?](https://hyggeiptv.app/help/m3u-vs-m3u8.html): The playlist format explained, and what tvg-id, tvg-logo and group-title do.
+- [How to choose an IPTV player for iPhone and iPad](https://hyggeiptv.app/help/choose-iptv-player-iphone.html): What to check before you pay: formats, casting, guide, privacy and price.
+
+## Pages
+
+- [Home](https://hyggeiptv.app/)
+- [Privacy policy](https://hyggeiptv.app/privacy.html)
+- [Support](https://hyggeiptv.app/support.html)
+- [Terms and licences](https://hyggeiptv.app/terms.html)
+
+## The home page in other languages
+
+- [English](https://hyggeiptv.app/)
+- [Norsk](https://hyggeiptv.app/no/)
+- [Svenska](https://hyggeiptv.app/sv/)
+- [Dansk](https://hyggeiptv.app/da/)
+- [Deutsch](https://hyggeiptv.app/de/)
+- [Español](https://hyggeiptv.app/es/)
+- [Português (Brasil)](https://hyggeiptv.app/pt-br/)
+- [Français](https://hyggeiptv.app/fr/)

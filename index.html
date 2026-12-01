@@ -3,71 +3,232 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Hygge IPTV – IPTV player for iPhone and iPad with Chromecast and AirPlay</title>
-<meta name="description" content="A fast, reliable and easy-to-use IPTV player for your own M3U playlists and Xtream Codes API logins. Chromecast that works, AirPlay, programme guide, import from a screenshot. Free for 3 days, no ads, no account.">
+<title>Hygge IPTV – IPTV player for iPhone &amp; iPad with Chromecast</title>
+<meta name="description" content="IPTV player for iPhone and iPad: your own M3U playlists and Xtream Codes logins, Chromecast that works, AirPlay and a TV guide. Free for 3 days, no ads.">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
 <meta name="theme-color" content="#0e1a36">
 <meta name="apple-itunes-app" content="app-id=6838486390">
 <link rel="canonical" href="https://hyggeiptv.app/">
+<link rel="alternate" hreflang="en" href="https://hyggeiptv.app/">
+<link rel="alternate" hreflang="nb" href="https://hyggeiptv.app/no/">
+<link rel="alternate" hreflang="sv" href="https://hyggeiptv.app/sv/">
+<link rel="alternate" hreflang="da" href="https://hyggeiptv.app/da/">
+<link rel="alternate" hreflang="de" href="https://hyggeiptv.app/de/">
+<link rel="alternate" hreflang="es" href="https://hyggeiptv.app/es/">
+<link rel="alternate" hreflang="pt-BR" href="https://hyggeiptv.app/pt-br/">
+<link rel="alternate" hreflang="fr" href="https://hyggeiptv.app/fr/">
+<link rel="alternate" hreflang="x-default" href="https://hyggeiptv.app/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Hygge IPTV">
-<meta property="og:title" content="Hygge IPTV – IPTV player for iPhone and iPad with Chromecast and AirPlay">
-<meta property="og:description" content="A fast, reliable and easy-to-use IPTV player for your own M3U playlists and Xtream Codes API logins. Chromecast that works, AirPlay, programme guide, import from a screenshot. Free for 3 days, no ads, no account.">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Hygge IPTV – IPTV player for iPhone &amp; iPad with Chromecast">
+<meta property="og:description" content="IPTV player for iPhone and iPad: your own M3U playlists and Xtream Codes logins, Chromecast that works, AirPlay and a TV guide. Free for 3 days, no ads.">
 <meta property="og:url" content="https://hyggeiptv.app/">
 <meta property="og:image" content="https://hyggeiptv.app/assets/share.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Hygge IPTV – IPTV player for iPhone and iPad with Chromecast and AirPlay">
-<meta name="twitter:description" content="A fast, reliable and easy-to-use IPTV player for your own M3U playlists and Xtream Codes API logins. Chromecast that works, AirPlay, programme guide, import from a screenshot. Free for 3 days, no ads, no account.">
+<meta name="twitter:title" content="Hygge IPTV – IPTV player for iPhone &amp; iPad with Chromecast">
+<meta name="twitter:description" content="IPTV player for iPhone and iPad: your own M3U playlists and Xtream Codes logins, Chromecast that works, AirPlay and a TV guide. Free for 3 days, no ads.">
 <meta name="twitter:image" content="https://hyggeiptv.app/assets/share.png">
+<link rel="icon" href="/assets/favicon.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="stylesheet" href="/style.css">
 <script type="application/ld+json">
 {
-  "@context": "https://schema.org",
-  "@type": "MobileApplication",
-  "name": "Hygge IPTV",
-  "description": "A media player for your own IPTV playlists (M3U links and Xtream Codes API logins) on iPhone and iPad, with Chromecast and AirPlay. It contains no channels, films or series.",
-  "applicationCategory": "EntertainmentApplication",
-  "operatingSystem": "iOS, iPadOS",
-  "url": "https://hyggeiptv.app/",
-  "installUrl": "https://apps.apple.com/app/id6838486390",
-  "image": "https://hyggeiptv.app/assets/icon-512.png",
-  "offers": {
-    "@type": "AggregateOffer",
-    "priceCurrency": "USD",
-    "lowPrice": "3.99",
-    "highPrice": "39.99",
-    "offerCount": "3"
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://hyggeiptv.app/#org",
+   "name": "Aksjefokus AS",
+   "url": "https://hyggeiptv.app/",
+   "email": "support@hyggeiptv.app",
+   "logo": "https://hyggeiptv.app/assets/icon-512.png",
+   "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Oslo",
+    "addressCountry": "NO"
+   }
   },
-  "publisher": {
-    "@type": "Organization",
-    "name": "Aksjefokus AS",
-    "url": "https://hyggeiptv.app/",
-    "email": "support@hyggeiptv.app"
+  {
+   "@type": "WebSite",
+   "@id": "https://hyggeiptv.app/#website",
+   "url": "https://hyggeiptv.app/",
+   "name": "Hygge IPTV",
+   "publisher": {
+    "@id": "https://hyggeiptv.app/#org"
+   },
+   "inLanguage": [
+    "en",
+    "nb",
+    "sv",
+    "da",
+    "de",
+    "es",
+    "pt-BR",
+    "fr"
+   ]
+  },
+  {
+   "@type": "MobileApplication",
+   "@id": "https://hyggeiptv.app/#app",
+   "name": "Hygge IPTV",
+   "alternateName": "Hygge IPTV Player",
+   "description": "A media player for your own IPTV playlists (M3U and M3U8 links and files, Xtream Codes API logins) on iPhone and iPad, with Chromecast, AirPlay and a TV guide. It contains no channels, films or series.",
+   "url": "https://hyggeiptv.app/",
+   "installUrl": "https://apps.apple.com/app/id6838486390",
+   "downloadUrl": "https://apps.apple.com/app/id6838486390",
+   "sameAs": [
+    "https://apps.apple.com/app/id6838486390"
+   ],
+   "applicationCategory": "EntertainmentApplication",
+   "applicationSubCategory": "IPTV player",
+   "operatingSystem": "iOS 17 or later, iPadOS 17 or later",
+   "inLanguage": "en",
+   "image": "https://hyggeiptv.app/assets/icon-512.png",
+   "screenshot": [
+    "https://hyggeiptv.app/assets/shots/cast.webp",
+    "https://hyggeiptv.app/assets/shots/player.webp",
+    "https://hyggeiptv.app/assets/shots/home.webp",
+    "https://hyggeiptv.app/assets/shots/add.webp",
+    "https://hyggeiptv.app/assets/shots/country.webp"
+   ],
+   "featureList": [
+    "Plays M3U and M3U8 playlists, from a link or a file",
+    "Xtream Codes API logins (server, username and password)",
+    "Import a playlist from a screenshot or by scanning a QR code with the camera",
+    "Chromecast, Google TV, Android TV and Nvidia Shield; when the provider does not let the TV fetch a stream, it goes through the phone",
+    "AirPlay to Apple TV and AirPlay TVs",
+    "TV guide (EPG) from XMLTV, with what is on now and next",
+    "Live TV, films and series, with resume where you stopped",
+    "Channels grouped by country and theme, with search in every folder",
+    "Favourites, recently watched and several playlists",
+    "Picture in picture",
+    "No account, no ads; playlists and logins stay on the device"
+   ],
+   "isAccessibleForFree": false,
+   "publisher": {
+    "@id": "https://hyggeiptv.app/#org"
+   },
+   "author": {
+    "@id": "https://hyggeiptv.app/#org"
+   },
+   "offers": [
+    {
+     "@type": "Offer",
+     "name": "Hygge Premium Monthly",
+     "price": "3.99",
+     "priceCurrency": "USD",
+     "url": "https://apps.apple.com/app/id6838486390"
+    },
+    {
+     "@type": "Offer",
+     "name": "Hygge Premium Yearly",
+     "price": "14.99",
+     "priceCurrency": "USD",
+     "url": "https://apps.apple.com/app/id6838486390"
+    },
+    {
+     "@type": "Offer",
+     "name": "Hygge Premium Lifetime",
+     "price": "39.99",
+     "priceCurrency": "USD",
+     "url": "https://apps.apple.com/app/id6838486390"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Does Hygge IPTV include channels?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. Hygge IPTV is only a player. It comes with no channels, films or series, and none are sold through it. You add the playlist or login you get from a provider you have an agreement with."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Which playlists and logins does it work with?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "M3U and M3U8 playlists, as a link or as a file, and Xtream Codes API logins (server address, username and password). You can type the details, paste them, read them from a screenshot or scan a QR code with the camera."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does it work with Chromecast?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. Pick your TV and tap a channel. Where the Chromecast can fetch the stream itself, it keeps playing while you leave the app. Where the provider's server does not allow that, which is the usual cause of the black screen IPTV users see on Chromecast, Hygge IPTV lets the TV fetch the stream through your phone, so it still gets a picture. Chromecast with Google TV, Android TV and Nvidia Shield work too."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I watch on Apple TV?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes, with AirPlay from your iPhone or iPad. Hygge IPTV runs on iPhone and iPad; there is no separate Apple TV app yet."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does it have a TV guide (EPG)?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. When your playlist or provider has an XMLTV guide, the app downloads it and shows what is on now and next on every row, with the full schedule in the player. Xtream Codes logins get the provider's guide automatically."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What does it cost?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Everything is free for 3 days. After that, Hygge Premium costs $3.99 a month, $14.99 a year or $39.99 once for life in the United States. Other countries see the price in their own currency in the App Store. There are no ads."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do I need an account?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. There is no sign-up. Your playlists, logins, favourites and history stay on your device, and logins are kept in the device keychain."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Which devices does it run on?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "iPhone and iPad with iOS or iPadOS 17 or later. There is no Android version."
+     }
+    }
+   ]
   }
+ ]
 }
 </script>
-<link rel="icon" href="assets/favicon.png">
-<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
-<link rel="stylesheet" href="style.css">
 </head>
 <body>
 <header><div class="wrap">
-  <a class="brand" href="index.html"><img src="assets/icon-512.png" alt="">Hygge&nbsp;<span>IPTV</span></a>
-  <nav><a href="index.html#setup">How it works</a><a href="index.html#pricing">Pricing</a><a href="privacy.html">Privacy</a><a href="support.html">Support</a><a href="terms.html">Terms and licences</a></nav>
+  <a class="brand" href="/"><img src="/assets/icon-512.png" width="40" height="40" alt="">Hygge&nbsp;<span>IPTV</span></a>
+  <nav><a href="/#setup">How it works</a><a href="/#pricing">Pricing</a><a href="/help/">Help</a><a href="/privacy.html">Privacy</a><a href="/support.html">Support</a></nav>
 </div></header>
 <main><div class="wrap wide">
 <section class="hero">
-  <img class="appicon" src="assets/icon-512.png" alt="Hygge IPTV app icon: an old TV showing a cabin with a lit window under mountains">
-  <p class="kicker">Streaming made simple.</p>
+  <img class="appicon" src="/assets/icon-512.png" width="512" height="512" alt="Hygge IPTV app icon: an old TV showing a cabin with a lit window under mountains">
+  <p class="kicker">IPTV player for iPhone and iPad</p>
   <h1>Your playlists, on the <span>big screen</span>.</h1>
-  <p class="lead">Hygge IPTV is a fast, reliable and easy-to-use player for iPhone and iPad. Add the playlist you already have, find what you want in seconds, and send it to your TV with Chromecast or AirPlay.</p>
-  <p class="cta"><a class="button" href="https://apps.apple.com/app/id6838486390">Download on the App Store</a><span class="aside">Free for 3 days. No ads. No account.</span></p>
+  <p class="lead">Hygge IPTV is a fast, reliable and easy-to-use player for iPhone and iPad. Add the M3U playlist or Xtream Codes login you already have, find what you want in seconds, and send it to your TV with Chromecast or AirPlay.</p>
+  <p class="cta"><a class="badge" href="https://apps.apple.com/app/id6838486390"><img src="/assets/badges/app-store-en.svg" width="162" height="54" alt="Download on the App Store"></a><span class="aside">Free for 3 days. No ads. No account.</span></p>
 </section>
 
 <section class="phones" aria-label="Screenshots from the app">
-  <figure><img src="assets/shots/cast.png" alt="The player while a channel is playing on a TV through Chromecast" loading="lazy"><figcaption>Cast to your TV</figcaption></figure>
-  <figure><img src="assets/shots/player.png" alt="The player with what is on now, the channels before and after, and the programme list" loading="lazy"><figcaption>Ready for match day</figcaption></figure>
-  <figure><img src="assets/shots/home.png" alt="The home screen with favourites, recently watched, countries and themes" loading="lazy"><figcaption>Everything in its place</figcaption></figure>
+  <figure><img src="/assets/shots/cast.webp" width="660" height="1434" alt="The player while a channel is playing on a TV through Chromecast"><figcaption>Cast to your TV</figcaption></figure>
+  <figure><img src="/assets/shots/player.webp" width="660" height="1434" alt="The player with what is on now, the channels before and after, and the programme list" loading="lazy"><figcaption>Ready for match day</figcaption></figure>
+  <figure><img src="/assets/shots/home.webp" width="660" height="1434" alt="The home screen with favourites, recently watched, countries and themes" loading="lazy"><figcaption>Everything in its place</figcaption></figure>
 </section>
 <p class="fineprint">Screenshots show the app's built-in demo playlist with invented channels.</p>
 
@@ -80,8 +241,9 @@
       <li><strong>Check</strong> what Hygge found: server, username and password (Xtream Codes API login), or an M3U link.</li>
       <li><strong>Watch.</strong> Your channels open the next time in a moment, straight from the device.</li>
     </ol>
+    <p><a href="/help/add-m3u-playlist-iphone.html">How to add an M3U playlist</a> · <a href="/help/xtream-codes-login-iphone.html">How to use an Xtream Codes login</a></p>
   </div>
-  <figure class="phone"><img src="assets/shots/add.png" alt="The add-playlist screen with import from a screenshot and from the camera" loading="lazy"></figure>
+  <figure class="phone"><img src="/assets/shots/add.webp" width="660" height="1434" alt="The add-playlist screen with import from a screenshot and from the camera" loading="lazy"></figure>
 </section>
 
 <section class="band reverse" id="cast">
@@ -93,8 +255,9 @@
       <li>AirPlay to Apple TV and AirPlay TVs</li>
       <li>Change channel from the phone while the TV plays</li>
     </ul>
+    <p><a href="/help/iptv-chromecast-iphone.html">Why IPTV shows a black screen on Chromecast</a></p>
   </div>
-  <figure class="phone"><img src="assets/shots/cast.png" alt="The cast panel: playing on the living room TV" loading="lazy"></figure>
+  <figure class="phone"><img src="/assets/shots/cast.webp" width="660" height="1434" alt="The cast panel: playing on the living room TV" loading="lazy"></figure>
 </section>
 
 <section class="band" id="find">
@@ -108,7 +271,7 @@
       <li>Several playlists, each with its own favourites</li>
     </ul>
   </div>
-  <figure class="phone"><img src="assets/shots/country.png" alt="A country folder with its groups and a search field" loading="lazy"></figure>
+  <figure class="phone"><img src="/assets/shots/country.webp" width="660" height="1434" alt="A country folder with its groups and a search field" loading="lazy"></figure>
 </section>
 
 <section id="pricing">
@@ -129,11 +292,25 @@
   <div class="card"><h3>Made for the big iPad too</h3><p>On a wide screen the picture sits beside the channel list and the programme guide.</p></div>
 </section>
 
+<section id="faq">
+  <h2 class="center">Questions and answers</h2>
+    <details><summary>Does Hygge IPTV include channels?</summary><p>No. Hygge IPTV is only a player. It comes with no channels, films or series, and none are sold through it. You add the playlist or login you get from a provider you have an agreement with.</p></details>
+  <details><summary>Which playlists and logins does it work with?</summary><p>M3U and M3U8 playlists, as a link or as a file, and Xtream Codes API logins (server address, username and password). You can type the details, paste them, read them from a screenshot or scan a QR code with the camera.</p></details>
+  <details><summary>Does it work with Chromecast?</summary><p>Yes. Pick your TV and tap a channel. Where the Chromecast can fetch the stream itself, it keeps playing while you leave the app. Where the provider's server does not allow that, which is the usual cause of the black screen IPTV users see on Chromecast, Hygge IPTV lets the TV fetch the stream through your phone, so it still gets a picture. Chromecast with Google TV, Android TV and Nvidia Shield work too.</p></details>
+  <details><summary>Can I watch on Apple TV?</summary><p>Yes, with AirPlay from your iPhone or iPad. Hygge IPTV runs on iPhone and iPad; there is no separate Apple TV app yet.</p></details>
+  <details><summary>Does it have a TV guide (EPG)?</summary><p>Yes. When your playlist or provider has an XMLTV guide, the app downloads it and shows what is on now and next on every row, with the full schedule in the player. Xtream Codes logins get the provider's guide automatically.</p></details>
+  <details><summary>What does it cost?</summary><p>Everything is free for 3 days. After that, Hygge Premium costs $3.99 a month, $14.99 a year or $39.99 once for life in the United States. Other countries see the price in their own currency in the App Store. There are no ads.</p></details>
+  <details><summary>Do I need an account?</summary><p>No. There is no sign-up. Your playlists, logins, favourites and history stay on your device, and logins are kept in the device keychain.</p></details>
+  <details><summary>Which devices does it run on?</summary><p>iPhone and iPad with iOS or iPadOS 17 or later. There is no Android version.</p></details>
+  <p class="center"><a href="/help/">More help: guides for playlists, Chromecast, AirPlay and the TV guide</a></p>
+</section>
+
 <div class="note"><p><strong>Hygge IPTV is only a player.</strong> It comes with no channels, films or series, and none are sold through it. You add content from a provider you have an agreement with.</p></div>
 
 </div></main>
 <footer><div class="wrap">
-  <p><a href="privacy.html">Privacy</a><a href="support.html">Support</a><a href="terms.html">Terms and licences</a></p>
+  <p><a href="/privacy.html">Privacy</a><a href="/support.html">Support</a><a href="/terms.html">Terms and licences</a><a href="/help/">Help</a></p>
+  <p class="langs">Other languages: <a href="/no/" hreflang="nb" lang="nb">Norsk</a> <a href="/sv/" hreflang="sv" lang="sv">Svenska</a> <a href="/da/" hreflang="da" lang="da">Dansk</a> <a href="/de/" hreflang="de" lang="de">Deutsch</a> <a href="/es/" hreflang="es" lang="es">Español</a> <a href="/pt-br/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a> <a href="/fr/" hreflang="fr" lang="fr">Français</a></p>
   <p>Hygge IPTV is a media player. It contains no channels, films or series, and has no connection to any content provider.</p>
   <p>Published by Aksjefokus AS, Oslo, Norway.</p>
 </div></footer>

@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>M3U vs M3U8: what is the difference for IPTV?</title>
+<meta name="description" content="M3U and M3U8 explained: the IPTV playlist format, the UTF-8 version, how HLS streams use .m3u8, and what tvg-id, tvg-logo and group-title mean.">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta name="theme-color" content="#0e1a36">
+<meta name="apple-itunes-app" content="app-id=6838486390">
+<link rel="canonical" href="https://hyggeiptv.app/help/m3u-vs-m3u8.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Hygge IPTV">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="M3U vs M3U8: what is the difference for IPTV?">
+<meta property="og:description" content="M3U and M3U8 explained: the IPTV playlist format, the UTF-8 version, how HLS streams use .m3u8, and what tvg-id, tvg-logo and group-title mean.">
+<meta property="og:url" content="https://hyggeiptv.app/help/m3u-vs-m3u8.html">
+<meta property="og:image" content="https://hyggeiptv.app/assets/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="M3U vs M3U8: what is the difference for IPTV?">
+<meta name="twitter:description" content="M3U and M3U8 explained: the IPTV playlist format, the UTF-8 version, how HLS streams use .m3u8, and what tvg-id, tvg-logo and group-title mean.">
+<meta name="twitter:image" content="https://hyggeiptv.app/assets/share.png">
+<link rel="icon" href="/assets/favicon.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="stylesheet" href="/style.css">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://hyggeiptv.app/#org",
+   "name": "Aksjefokus AS",
+   "url": "https://hyggeiptv.app/",
+   "email": "support@hyggeiptv.app",
+   "logo": "https://hyggeiptv.app/assets/icon-512.png",
+   "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Oslo",
+    "addressCountry": "NO"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Hygge IPTV",
+     "item": "https://hyggeiptv.app/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Help",
+     "item": "https://hyggeiptv.app/help/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "M3U vs M3U8: what is the difference?",
+     "item": "https://hyggeiptv.app/help/m3u-vs-m3u8.html"
+    }
+   ]
+  },
+  {
+   "@type": "TechArticle",
+   "headline": "M3U vs M3U8: what is the difference?",
+   "description": "M3U and M3U8 explained: the IPTV playlist format, the UTF-8 version, how HLS streams use .m3u8, and what tvg-id, tvg-logo and group-title mean.",
+   "url": "https://hyggeiptv.app/help/m3u-vs-m3u8.html",
+   "inLanguage": "en",
+   "datePublished": "2026-12-01",
+   "dateModified": "2026-12-01",
+   "author": {
+    "@id": "https://hyggeiptv.app/#org"
+   },
+   "publisher": {
+    "@id": "https://hyggeiptv.app/#org"
+   },
+   "image": "https://hyggeiptv.app/assets/share.png",
+   "about": {
+    "@type": "MobileApplication",
+    "name": "Hygge IPTV",
+    "url": "https://hyggeiptv.app/",
+    "installUrl": "https://apps.apple.com/app/id6838486390"
+   }
+  }
+ ]
+}
+</script>
+</head>
+<body>
+<header><div class="wrap">
+  <a class="brand" href="/"><img src="/assets/icon-512.png" width="40" height="40" alt="">Hygge&nbsp;<span>IPTV</span></a>
+  <nav><a href="/#setup">How it works</a><a href="/#pricing">Pricing</a><a href="/help/">Help</a><a href="/privacy.html">Privacy</a><a href="/support.html">Support</a></nav>
+</div></header>
+<main><div class="wrap">
+<p class="crumbs"><a href="/">Hygge IPTV</a> › <a href="/help/">Help</a></p>
+<article>
+<h1>M3U vs M3U8: what is the difference?</h1>
+<p class="updated">Updated 1 December 2026</p>
+<p class="lead">Both names turn up everywhere in IPTV. In short: they are the same text format, M3U8 is the UTF-8 version, and the .m3u8 ending is also used by HLS video streams.</p>
+<h2>M3U: a list of addresses</h2>
+<p>An M3U file is plain text: a list of media addresses, one per line. IPTV playlists use the extended form, which starts with <code>#EXTM3U</code> and puts a line with details before each channel:</p>
+<pre><code>#EXTM3U x-tvg-url="https://example.com/guide.xml"
+#EXTINF:-1 tvg-id="news.example" tvg-logo="https://example.com/news.png" group-title="News",Example News
+http://example.com/live/news.ts</code></pre>
+<ul>
+  <li><code>tvg-id</code> links the channel to the TV guide.</li>
+  <li><code>tvg-logo</code> is the address of the channel's logo.</li>
+  <li><code>group-title</code> is the group the channel belongs to.</li>
+  <li>The text after the comma is the channel's name, and the next line is its stream address.</li>
+  <li><code>x-tvg-url</code> on the first line names the TV guide (XMLTV) for the whole list.</li>
+</ul>
+
+<h2>M3U8: the same thing in UTF-8</h2>
+<p>M3U8 is the same format, written in UTF-8 so that names in any language (Ø, é, ü, Arabic, Greek) come out right. Most IPTV links today are UTF-8 whatever their ending says.</p>
+
+<h2>And .m3u8 for video streams</h2>
+<p>The same ending is used by HLS, the streaming format Apple made. There an <code>.m3u8</code> file is not a channel list but the list of short video pieces that make up one stream. So in an IPTV playlist, each channel's address may itself end in <code>.m3u8</code> (an HLS stream) or in <code>.ts</code> (a continuous MPEG-TS stream). The difference can matter for <a href="/help/iptv-chromecast-iphone.html">Chromecast</a>, which plays HLS and MP4 but not every other stream type.</p>
+
+<h2>Which does Hygge IPTV open?</h2>
+<p><a href="https://apps.apple.com/app/id6838486390">Hygge IPTV</a> opens both, as a link or a file, and plays HLS, MPEG-TS and the common film formats. See <a href="/help/add-m3u-playlist-iphone.html">how to add an M3U playlist</a>.</p>
+</article>
+<div class="note"><p><strong>Hygge IPTV</strong> is an IPTV player for iPhone and iPad with Chromecast, AirPlay and a TV guide. Free for 3 days, no ads, no account. <a href="https://apps.apple.com/app/id6838486390">Get it on the App Store</a>.</p></div>
+<h2>More help</h2>
+<ul><li><a href="/help/add-m3u-playlist-iphone.html">How to add an M3U playlist on iPhone and iPad</a></li><li><a href="/help/xtream-codes-login-iphone.html">How to use an Xtream Codes API login on iPhone and iPad</a></li><li><a href="/help/iptv-chromecast-iphone.html">How to cast IPTV from iPhone to Chromecast, and why you get a black screen</a></li><li><a href="/help/iptv-apple-tv-airplay.html">How to watch IPTV on Apple TV with AirPlay from iPhone or iPad</a></li><li><a href="/help/epg-tv-guide-not-showing.html">TV guide (EPG) not showing, or showing the wrong times</a></li><li><a href="/help/choose-iptv-player-iphone.html">How to choose an IPTV player for iPhone and iPad</a></li></ul>
+
+</div></main>
+<footer><div class="wrap">
+  <p><a href="/privacy.html">Privacy</a><a href="/support.html">Support</a><a href="/terms.html">Terms and licences</a><a href="/help/">Help</a></p>
+  <p class="langs">Other languages: <a href="/no/" hreflang="nb" lang="nb">Norsk</a> <a href="/sv/" hreflang="sv" lang="sv">Svenska</a> <a href="/da/" hreflang="da" lang="da">Dansk</a> <a href="/de/" hreflang="de" lang="de">Deutsch</a> <a href="/es/" hreflang="es" lang="es">Español</a> <a href="/pt-br/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a> <a href="/fr/" hreflang="fr" lang="fr">Français</a></p>
+  <p>Hygge IPTV is a media player. It contains no channels, films or series, and has no connection to any content provider.</p>
+  <p>Published by Aksjefokus AS, Oslo, Norway.</p>
+</div></footer>
+</body>
+</html>

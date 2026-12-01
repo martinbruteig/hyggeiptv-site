@@ -1,7 +1,151 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://hyggeiptv.app/</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://hyggeiptv.app/privacy.html</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://hyggeiptv.app/support.html</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://hyggeiptv.app/terms.html</loc><lastmod>2026-12-01</lastmod></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://hyggeiptv.app/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hyggeiptv.app/"/>
+    <xhtml:link rel="alternate" hreflang="nb" href="https://hyggeiptv.app/no/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://hyggeiptv.app/sv/"/>
+    <xhtml:link rel="alternate" hreflang="da" href="https://hyggeiptv.app/da/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://hyggeiptv.app/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hyggeiptv.app/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://hyggeiptv.app/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://hyggeiptv.app/fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hyggeiptv.app/"/>
+  </url>
+  <url>
+    <loc>https://hyggeiptv.app/no/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hyggeiptv.app/"/>
+    <xhtml:link rel="alternate" hreflang="nb" href="https://hyggeiptv.app/no/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://hyggeiptv.app/sv/"/>
+    <xhtml:link rel="alternate" hreflang="da" href="https://hyggeiptv.app/da/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://hyggeiptv.app/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hyggeiptv.app/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://hyggeiptv.app/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://hyggeiptv.app/fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hyggeiptv.app/"/>
+  </url>
+  <url>
+    <loc>https://hyggeiptv.app/sv/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hyggeiptv.app/"/>
+    <xhtml:link rel="alternate" hreflang="nb" href="https://hyggeiptv.app/no/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://hyggeiptv.app/sv/"/>
+    <xhtml:link rel="alternate" hreflang="da" href="https://hyggeiptv.app/da/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://hyggeiptv.app/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hyggeiptv.app/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://hyggeiptv.app/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://hyggeiptv.app/fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hyggeiptv.app/"/>
+  </url>
+  <url>
+    <loc>https://hyggeiptv.app/da/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hyggeiptv.app/"/>
+    <xhtml:link rel="alternate" hreflang="nb" href="https://hyggeiptv.app/no/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://hyggeiptv.app/sv/"/>
+    <xhtml:link rel="alternate" hreflang="da" href="https://hyggeiptv.app/da/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://hyggeiptv.app/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hyggeiptv.app/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://hyggeiptv.app/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://hyggeiptv.app/fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hyggeiptv.app/"/>
+  </url>
+  <url>
+    <loc>https://hyggeiptv.app/de/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hyggeiptv.app/"/>
+    <xhtml:link rel="alternate" hreflang="nb" href="https://hyggeiptv.app/no/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://hyggeiptv.app/sv/"/>
+    <xhtml:link rel="alternate" hreflang="da" href="https://hyggeiptv.app/da/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://hyggeiptv.app/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hyggeiptv.app/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://hyggeiptv.app/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://hyggeiptv.app/fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hyggeiptv.app/"/>
+  </url>
+  <url>
+    <loc>https://hyggeiptv.app/es/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hyggeiptv.app/"/>
+    <xhtml:link rel="alternate" hreflang="nb" href="https://hyggeiptv.app/no/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://hyggeiptv.app/sv/"/>
+    <xhtml:link rel="alternate" hreflang="da" href="https://hyggeiptv.app/da/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://hyggeiptv.app/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hyggeiptv.app/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://hyggeiptv.app/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://hyggeiptv.app/fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hyggeiptv.app/"/>
+  </url>
+  <url>
+    <loc>https://hyggeiptv.app/pt-br/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hyggeiptv.app/"/>
+    <xhtml:link rel="alternate" hreflang="nb" href="https://hyggeiptv.app/no/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://hyggeiptv.app/sv/"/>
+    <xhtml:link rel="alternate" hreflang="da" href="https://hyggeiptv.app/da/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://hyggeiptv.app/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hyggeiptv.app/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://hyggeiptv.app/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://hyggeiptv.app/fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hyggeiptv.app/"/>
+  </url>
+  <url>
+    <loc>https://hyggeiptv.app/fr/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hyggeiptv.app/"/>
+    <xhtml:link rel="alternate" hreflang="nb" href="https://hyggeiptv.app/no/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://hyggeiptv.app/sv/"/>
+    <xhtml:link rel="alternate" hreflang="da" href="https://hyggeiptv.app/da/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://hyggeiptv.app/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hyggeiptv.app/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://hyggeiptv.app/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://hyggeiptv.app/fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hyggeiptv.app/"/>
+  </url>
+  <url>
+    <loc>https://hyggeiptv.app/privacy.html</loc>
+    <lastmod>2026-12-01</lastmod>
+  </url>
+  <url>
+    <loc>https://hyggeiptv.app/support.html</loc>
+    <lastmod>2026-12-01</lastmod>
+  </url>
+  <url>
+    <loc>https://hyggeiptv.app/terms.html</loc>
+    <lastmod>2026-12-01</lastmod>
+  </url>
+  <url>
+    <loc>https://hyggeiptv.app/help/</loc>
+    <lastmod>2026-12-01</lastmod>
+  </url>
+  <url>
+    <loc>https://hyggeiptv.app/help/add-m3u-playlist-iphone.html</loc>
+    <lastmod>2026-12-01</lastmod>
+  </url>
+  <url>
+    <loc>https://hyggeiptv.app/help/xtream-codes-login-iphone.html</loc>
+    <lastmod>2026-12-01</lastmod>
+  </url>
+  <url>
+    <loc>https://hyggeiptv.app/help/iptv-chromecast-iphone.html</loc>
+    <lastmod>2026-12-01</lastmod>
+  </url>
+  <url>
+    <loc>https://hyggeiptv.app/help/iptv-apple-tv-airplay.html</loc>
+    <lastmod>2026-12-01</lastmod>
+  </url>
+  <url>
+    <loc>https://hyggeiptv.app/help/epg-tv-guide-not-showing.html</loc>
+    <lastmod>2026-12-01</lastmod>
+  </url>
+  <url>
+    <loc>https://hyggeiptv.app/help/m3u-vs-m3u8.html</loc>
+    <lastmod>2026-12-01</lastmod>
+  </url>
+  <url>
+    <loc>https://hyggeiptv.app/help/choose-iptv-player-iphone.html</loc>
+    <lastmod>2026-12-01</lastmod>
+  </url>
 </urlset>

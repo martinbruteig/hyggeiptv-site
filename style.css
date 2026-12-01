@@ -78,3 +78,28 @@ section[id], .cards { margin-top: 84px; }
   section[id], .cards { margin-top: 60px; }
   nav a { margin-left: 12px; font-size: 14px; }
 }
+
+/* Questions and answers */
+#faq details { background: rgba(19, 34, 74, 0.7); border: 1px solid var(--line); border-radius: 16px; padding: 4px 20px; margin: 10px auto; max-width: 760px; }
+#faq summary, article details summary { cursor: pointer; font-weight: 700; padding: 12px 0; color: var(--cream); }
+#faq details p { margin: 0 0 14px; color: var(--muted); }
+article details { border-top: 1px solid var(--line); padding: 2px 0; }
+article details p { margin: 0 0 12px; color: var(--muted); }
+
+/* Help pages */
+.crumbs { color: var(--muted); font-size: 14.5px; margin: 0 0 18px; }
+.crumbs a { color: var(--muted); }
+.helplist { list-style: none; padding: 0; }
+.helplist li { background: rgba(19, 34, 74, 0.7); border: 1px solid var(--line); border-radius: 16px; padding: 16px 20px; margin-bottom: 12px; }
+.helplist a { text-decoration: none; }
+.helplist span { color: var(--muted); font-size: 15.5px; }
+article ol li, article ul li { margin-bottom: 8px; }
+dl.msgs dt { font-weight: 700; color: var(--cream); margin-top: 16px; }
+dl.msgs dd { margin: 4px 0 0; color: #e3dccf; }
+code { font: 0.9em ui-monospace, "SF Mono", Menlo, Consolas, monospace; background: rgba(251, 235, 213, 0.08); padding: 1px 5px; border-radius: 6px; }
+pre { background: #0a1228; border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px; overflow-x: auto; }
+pre code { background: none; padding: 0; white-space: pre; }
+.langs a { margin-right: 10px; }
+.badge { display: inline-block; line-height: 0; border-radius: 10px; }
+.badge img { display: block; height: 54px; width: auto; }
+.badge:focus-visible { outline: 3px solid var(--cream); outline-offset: 3px; }
