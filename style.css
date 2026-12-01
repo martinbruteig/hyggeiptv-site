@@ -39,7 +39,9 @@ footer a { color: var(--muted); margin-right: 16px; }
 .kicker { color: var(--orange); font-weight: 700; letter-spacing: 0.04em; margin: 22px 0 6px; }
 .hero h1 { max-width: 15em; margin-left: auto; margin-right: auto; }
 .cta { margin-top: 26px; display: flex; gap: 16px; align-items: center; justify-content: center; flex-wrap: wrap; }
-.button { background: var(--orange); color: #1a1206; font-weight: 800; padding: 13px 26px; border-radius: 999px; }
+.button { background: var(--orange); color: #1a1206; font-weight: 800; padding: 13px 26px; border-radius: 999px; text-decoration: none; transition: filter 0.15s; }
+.button:hover { filter: brightness(1.1); }
+.button:focus-visible { outline: 3px solid var(--cream); outline-offset: 3px; }
 .aside { color: var(--muted); font-size: 15.5px; }
 .center { text-align: center; margin-left: auto; margin-right: auto; }
 .fineprint { color: var(--muted); font-size: 14px; }
