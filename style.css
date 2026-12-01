@@ -102,8 +102,8 @@ pre code { background: none; padding: 0; white-space: pre; }
 .langs a { margin-right: 10px; }
 /* App Store badge: Apple's artwork as it is (no shadow or glow on it), given room and a row of its own. */
 .store { margin-top: 34px; display: flex; flex-direction: column; align-items: center; gap: 20px; }
-.badge { display: inline-block; line-height: 0; border-radius: 15px; padding: 0; transition: transform 0.18s ease; }
-.badge img { display: block; height: 64px; width: auto; }
+.badge { display: inline-block; line-height: 0; border-radius: 8px; padding: 0; transition: transform 0.18s ease; }
+.badge img { display: block; height: 50px; width: auto; border-radius: 0; box-shadow: none; } /* undo .hero img (the app icon's corners and glow) */
 .badge:hover { transform: translateY(-2px); }
 .badge:active { transform: translateY(0); }
 .badge:focus-visible { outline: 3px solid var(--orange); outline-offset: 5px; }
@@ -117,7 +117,7 @@ pre code { background: none; padding: 0; white-space: pre; }
 .closing h2 { font-size: clamp(26px, 4vw, 36px); line-height: 1.15; margin: 20px auto 0; max-width: 16em; text-wrap: balance; }
 .closing .store { margin-top: 28px; }
 @media (max-width: 760px) {
-  .badge img { height: 56px; }
+  .badge img { height: 48px; }
   .closing { padding: 44px 18px 40px; margin-top: 64px; }
 }
 /* Question rows: our own open/close mark instead of the browser's triangle. */
